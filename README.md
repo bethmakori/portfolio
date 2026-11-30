@@ -19,7 +19,7 @@ I'm currently a Senior Business Analytics student at the University of Delaware.
 | Excel | 3 |
 | Python | 1 |
 | Data visualization | 2 |
-| Machine learning | 1 |
+| Machine learning | 5 |
 | Presenting to a team | 3 |
 
 ## My projects
