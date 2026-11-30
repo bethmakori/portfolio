@@ -3,7 +3,8 @@
 ** Business Analytics student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="200" alt="Busy Streets in Nairobi" src="https://github.com/user-attachments/assets/8a69118a-ec8a-4160-b699-717e2dff4f05" />
+
 
 ## About me
 
