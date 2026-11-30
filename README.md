@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Beth 👋
 
-**(Your major) student · Future data analyst**
+** Business Analytics student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
@@ -8,7 +8,7 @@
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I'm currently a Senior Business Analytics student at the University of Delaware. I have a minor in French also. My hobbies are running, reading, and painting. I would like an analytics job with a company that prioritizes growth and creativity. 
 
 ## My skills
 
