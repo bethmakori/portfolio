@@ -9,8 +9,7 @@
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-I'm currently a Senior Business Analytics student at the University of Delaware. I have a minor in French also. My hobbies are running, reading, and painting. I would like an analytics job with a company that prioritizes growth and creativity. 
-‎
+I'm currently a Senior Business Analytics student at the University of Delaware. I have a minor in French also. My hobbies are running, reading, and painting. I would like an analytics job with a company that prioritizes growth and creativity. ‎
 
 ## My skills
 <!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
