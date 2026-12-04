@@ -1,0 +1,748 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bethany Makori | Business Analytics Student and Aspiring Data Analyst">
+  <title>Bethany Makori | Data Analytics Portfolio</title>
+
+  <style>
+    :root {
+      --background: #f7f8f6;
+      --surface: #ffffff;
+      --primary: #193b35;
+      --secondary: #56736a;
+      --accent: #dce9e2;
+      --text: #26332f;
+      --muted: #718078;
+      --border: #e4e9e5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 88%);
+      margin: auto;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      color: var(--primary);
+      font-size: 1.2rem;
+      font-weight: 750;
+      letter-spacing: -0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 27px;
+      list-style: none;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 490px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+      padding: 85px 0;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .eyebrow {
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      color: var(--primary);
+      font-size: clamp(2.8rem, 6vw, 4.5rem);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.1rem, 2vw, 1.45rem);
+      font-weight: 500;
+      color: var(--secondary);
+      margin-bottom: 22px;
+    }
+
+    .hero-description {
+      max-width: 570px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 23px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+
+    .button-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .button-primary:hover {
+      background: var(--secondary);
+      transform: translateY(-2px);
+    }
+
+    .button-outline {
+      border: 1px solid var(--primary);
+      color: var(--primary);
+    }
+
+    .button-outline:hover {
+      background: var(--accent);
+    }
+
+    .profile-image {
+      width: 290px;
+      height: 340px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 12px;
+      border: 8px solid white;
+      box-shadow: 0 15px 40px rgba(25, 59, 53, 0.12);
+      flex-shrink: 0;
+    }
+
+    /* General sections */
+    section {
+      padding: 75px 0;
+      scroll-margin-top: 20px;
+    }
+
+    .section-heading {
+      margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+      font-size: 2rem;
+      color: var(--primary);
+      letter-spacing: -0.7px;
+      margin-bottom: 8px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .about {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-text {
+      max-width: 850px;
+      color: #596760;
+      font-size: 1.05rem;
+    }
+
+    /* Experience */
+    .experience-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .experience-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 27px 30px;
+    }
+
+    .experience-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 12px;
+    }
+
+    .experience-card h3 {
+      color: var(--primary);
+      font-size: 1.15rem;
+    }
+
+    .company {
+      color: var(--secondary);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    .location {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+
+    .experience-card ul {
+      padding-left: 20px;
+      color: #596760;
+      font-size: 0.93rem;
+    }
+
+    .experience-card li {
+      padding: 3px 0;
+    }
+
+    /* Education */
+    .education {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .education-card {
+      background: var(--background);
+      border-left: 4px solid var(--secondary);
+      padding: 27px 30px;
+      border-radius: 5px;
+    }
+
+    .education-card h3 {
+      color: var(--primary);
+      font-size: 1.25rem;
+    }
+
+    .degree {
+      color: var(--secondary);
+      font-weight: 600;
+      margin: 5px 0;
+    }
+
+    .coursework {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 15px;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill-tag {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--primary);
+      padding: 9px 17px;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid #d0ded5;
+    }
+
+    .skill-category {
+      margin-bottom: 25px;
+    }
+
+    .skill-category h3 {
+      font-size: 0.95rem;
+      color: var(--secondary);
+      margin-bottom: 12px;
+    }
+
+    /* Projects */
+    .projects {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      display: block;
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--background);
+      transition: all 0.25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--secondary);
+      box-shadow: 0 10px 25px rgba(25, 59, 53, 0.08);
+    }
+
+    .project-number {
+      font-size: 0.8rem;
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: 700;
+    }
+
+    .project-card h3 {
+      color: var(--primary);
+      font-size: 1.25rem;
+      margin: 12px 0;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 20px;
+      color: var(--secondary);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+      background: var(--primary);
+      color: white;
+    }
+
+    .contact h2 {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .contact p {
+      color: #d0ddd6;
+      margin-bottom: 25px;
+    }
+
+    .linkedin-link {
+      display: inline-block;
+      border: 1px solid #d0ddd6;
+      border-radius: 6px;
+      padding: 12px 25px;
+      color: white;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .linkedin-link:hover {
+      background: white;
+      color: var(--primary);
+    }
+
+    footer {
+      background: #142e29;
+      color: #b6c6bd;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.82rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 750px) {
+      .nav-links {
+        gap: 13px;
+        font-size: 0.78rem;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 55px 0;
+        gap: 30px;
+      }
+
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .profile-image {
+        width: 220px;
+        height: 250px;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-top {
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+
+    @media (max-width: 430px) {
+      .nav-links {
+        gap: 9px;
+        font-size: 0.7rem;
+      }
+
+      .logo {
+        font-size: 1rem;
+      }
+
+      .experience-card,
+      .education-card {
+        padding: 22px 18px;
+      }
+
+      .section-heading h2 {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header and Navigation -->
+  <header class="container">
+    <nav>
+      <a href="#" class="logo">BM.</a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Business Analytics · University of Delaware</p>
+
+        <h1>Bethany Makori</h1>
+
+        <h2>Business Analytics Student | Aspiring Data Analyst</h2>
+
+        <p class="hero-description">
+          Combining analytical training, technical skills, and hands-on
+          leadership experience to turn information into meaningful insights.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="button button-primary">View My Projects</a>
+          <a href="#contact" class="button button-outline">Connect With Me</a>
+        </div>
+      </div>
+
+      <img
+        src="https://github.com/user-attachments/assets/8a69118a-ec8a-4160-b699-717e2dff4f05"
+        alt="Bethany Makori"
+        class="profile-image"
+      >
+    </div>
+  </header>
+
+  <!-- About Me -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-heading">
+        <h2>About Me</h2>
+        <p>A little about my background and interests.</p>
+      </div>
+
+      <p class="about-text">
+        I am a Business Analytics student at the University of Delaware
+        concentrating in Marketing with a minor in French. I have developed
+        skills in Python, SQL, Tableau, and RStudio through my academic
+        coursework, while gaining hands-on experience in team leadership
+        and customer-facing operations. I enjoy combining analytical
+        problem-solving with communication, collaboration, and practical
+        experience.
+      </p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Experience</h2>
+        <p>Professional experience in supervision, operations, service, and leadership.</p>
+      </div>
+
+      <div class="experience-list">
+
+        <article class="experience-card">
+          <div class="experience-top">
+            <div>
+              <h3>Student Supervisor</h3>
+              <p class="company">UDairy Creamery</p>
+            </div>
+            <span class="date">January 2026 – Present</span>
+          </div>
+
+          <p class="location">Newark, DE</p>
+
+          <ul>
+            <li>Supervise student staff, assign tasks, manage shift workflows, and resolve operational issues in real time.</li>
+            <li>Update nightly Excel tracking sheets to record shift data and maintain accurate records.</li>
+            <li>Count and reconcile cash at the end of each shift to support accurate financial reporting.</li>
+            <li>Coordinate deliveries and manage inventory to maintain product availability and operational continuity.</li>
+            <li>Train new employees on POS systems, food safety standards, and production procedures.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-top">
+            <div>
+              <h3>Food Service Worker</h3>
+              <p class="company">UDairy Creamery</p>
+            </div>
+            <span class="date">August 2024 – December 2025</span>
+          </div>
+
+          <p class="location">Newark, DE</p>
+
+          <ul>
+            <li>Provided customer service, fulfilled orders efficiently, and processed transactions accurately using POS systems.</li>
+            <li>Produced ice cream using standardized recipes and production equipment while maintaining an organized workspace.</li>
+            <li>Rotated across customer service, ice cream production, and cafe food preparation roles.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-top">
+            <div>
+              <h3>Director of Service and Sustainability</h3>
+              <p class="company">New York University</p>
+            </div>
+            <span class="date">September 2023 – May 2024</span>
+          </div>
+
+          <p class="location">New York, NY</p>
+
+          <ul>
+            <li>Organized and led 12 community service events with local nonprofits and campus organizations, engaging over 500 students.</li>
+            <li>Developed residence hall sustainability programs, including recycling drives, energy-saving campaigns, and educational workshops.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-top">
+            <div>
+              <h3>Sales Associate</h3>
+              <p class="company">The Children's Place</p>
+            </div>
+            <span class="date">November 2021 – September 2022</span>
+          </div>
+
+          <p class="location">Newark, DE</p>
+
+          <ul>
+            <li>Assisted customers with product selection and answered questions to support sales and customer satisfaction.</li>
+            <li>Processed cash, credit, and return transactions while maintaining a balanced cash drawer.</li>
+            <li>Executed merchandising, stocking, and floor set changes according to company standards.</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="education" id="education">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Education</h2>
+        <p>Academic background and relevant coursework.</p>
+      </div>
+
+      <div class="education-card">
+        <h3>University of Delaware</h3>
+        <p class="company">Newark, Delaware</p>
+
+        <p class="degree">
+          Bachelor of Science in Business Analytics
+        </p>
+
+        <p>Marketing Concentration | French Minor</p>
+
+        <p class="coursework">
+          <strong>Relevant Coursework:</strong>
+          Microeconomics, Macroeconomics, Introduction to Programming,
+          Database Management, Calculus I, and Statistics.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Skills</h2>
+        <p>Technical tools, software, and language experience.</p>
+      </div>
+
+      <div class="skill-category">
+        <h3>Analytics & Programming</h3>
+        <div class="skills-grid">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">RStudio</span>
+          <span class="skill-tag">Tableau</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Microsoft Office</h3>
+        <div class="skills-grid">
+          <span class="skill-tag">Excel</span>
+          <span class="skill-tag">Access</span>
+          <span class="skill-tag">Word</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Adobe Creative Suite</h3>
+        <div class="skills-grid">
+          <span class="skill-tag">Photoshop</span>
+          <span class="skill-tag">InDesign</span>
+          <span class="skill-tag">Illustrator</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Languages</h3>
+        <div class="skills-grid">
+          <span class="skill-tag">French – Conversational</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-heading">
+        <h2>My Projects</h2>
+        <p>Explore my academic and analytical work.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <a href="projects/project-1.html" class="project-card">
+          <span class="project-number">Project 01</span>
+          <h3>My First Project</h3>
+          <p>Explore my project and analytical work.</p>
+          <span class="project-link">View Project →</span>
+        </a>
+
+        <a href="projects/project-2.html" class="project-card">
+          <span class="project-number">Project 02</span>
+          <h3>My Second Project</h3>
+          <p>Explore my project and analytical work.</p>
+          <span class="project-link">View Project →</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Let's Connect</h2>
+      <p>Feel free to connect with me professionally on LinkedIn.</p>
+
+      <a
+        href="https://www.linkedin.com/in/bethmakori"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="linkedin-link"
+      >
+        Connect on LinkedIn →
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Bethany Makori. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
