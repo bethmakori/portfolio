@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Can a Team of Trees Beat One Tree? | Bethany Makori</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      background: #f7f8f6;
+      color: #26332f;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 88%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 25px 0;
+      border-bottom: 1px solid #e4e9e5;
+      background: #f7f8f6;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #56736a;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover {
+      color: #193b35;
+    }
+
+    main {
+      padding: 75px 0;
+    }
+
+    .hero {
+      padding: 30px 0 55px;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: #56736a;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      color: #193b35;
+      font-size: clamp(2.8rem, 6vw, 4.5rem);
+      line-height: 1.1;
+      letter-spacing: -2px;
+      margin-bottom: 22px;
+    }
+
+    .intro {
+      color: #718078;
+      font-size: 1.1rem;
+      max-width: 700px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e4e9e5;
+      border-radius: 10px;
+      padding: 27px 30px;
+      box-shadow: 0 5px 18px rgba(25, 59, 53, 0.035);
+    }
+
+    .card h2 {
+      color: #193b35;
+      font-size: 1.2rem;
+      margin-bottom: 13px;
+      letter-spacing: -0.3px;
+    }
+
+    .card p {
+      color: #56736a;
+      font-size: 0.98rem;
+    }
+
+    .tools-card {
+      grid-column: 1 / -1;
+      background: #f7f8f6;
+    }
+
+    .tools-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .tools-list li {
+      background: #dce9e2;
+      color: #193b35;
+      border-radius: 6px;
+      padding: 7px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    footer {
+      border-top: 1px solid #e4e9e5;
+      padding: 25px 0;
+      color: #718078;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      main {
+        padding: 55px 0;
+      }
+
+      .hero {
+        padding: 20px 0 40px;
+      }
+
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tools-card {
+        grid-column: auto;
+      }
+
+      .card {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a class="back-link" href="../index.html">← Back to my portfolio</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Project</p>
+      <h1>Can a Team of Trees Beat One Tree?</h1>
+      <p class="intro">
+        Comparing a random forest with a single decision tree to predict customer churn.
+      </p>
+    </section>
+
+    <section class="project-grid">
+      <article class="card">
+        <h2>The Business Question</h2>
+        <p>Can we predict customer churn more accurately than with a single decision tree?</p>
+      </article>
+
+      <article class="card">
+        <h2>What I Did</h2>
+        <p>I trained a random forest. A random forest is hundreds of decision trees that each vote, and the majority wins.</p>
+      </article>
+
+      <article class="card">
+        <h2>What I Found</h2>
+        <p>The forest was more accurate on new customers than one tree, because the trees' mistakes cancel out.</p>
+      </article>
+
+      <article class="card">
+        <h2>Why It Matters</h2>
+        <p>Better predictions mean the company calls the right customers and wastes less money.</p>
+      </article>
+
+      <article class="card tools-card">
+        <h2>Tools</h2>
+        <ul class="tools-list">
+          <li>Python</li>
+          <li>scikit-learn (RandomForestClassifier)</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Can a Team of Trees Beat One Tree?
+    </div>
+  </footer>
+
+</body>
+</html>
