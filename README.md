@@ -26,6 +26,8 @@ I'm currently a Senior Business Analytics student at the University of Delaware.
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
 - [My second project](projects/project-2.md)
+- [My second project](projects/BethanyMakori(1).pynb.md)
+
   
 ## Contact
 
