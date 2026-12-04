@@ -26,7 +26,7 @@ I'm currently a Senior Business Analytics student at the University of Delaware.
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
 - [My second project](projects/project-2.md)
-- [Final class project for BANA308](projects/Bethany_Makori(1).ipynb)
+- [Final class project for BANA308](https://github.com/bethmakori/portfolio/blob/979ccbde8d8b224d5a1f21ee9d0161aa272fccd4/projects/Bethany_Makori%20(1).ipynb)
 
   
 ## Contact
